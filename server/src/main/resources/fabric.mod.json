@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "eternalset",
+  "version": "${version}",
+  "name": "Eternal Set",
+  "description": "Server-side Eternal Set relics: 4 armour pieces, sword, trident, shield and mace with custom abilities.",
+  "authors": ["Omkar"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.omkar.eternalset.EternalSetMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
